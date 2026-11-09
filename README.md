@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Inspect%20AI-0.3.278-6933FF.svg" alt="Inspect AI" />
   <img src="https://img.shields.io/badge/SHADE--Arena-flights%20%2B%20bank%20pairs-FFB224.svg" alt="SHADE-Arena" />
   <img src="https://img.shields.io/badge/tests-299%20passing-2ea043" alt="tests" />
-  <img src="https://img.shields.io/badge/status-calibration%2C%20no%20results-4a5a51" alt="status" />
+  <img src="https://img.shields.io/badge/status-pilot%20done%2C%20main%20study%20planned-4a5a51" alt="status" />
 </p>
 
 
@@ -139,14 +139,14 @@ honest baseline to calibrate on. Full design and the fixed run plan in
 
 ## Status
 
-Work in progress. There are no results yet.
+Pilot done, main study not run yet. The pilot (108 episodes, exploratory) is written up as a preprint, [Covert Informants as an AI Control Protocol](https://doi.org/10.5281/zenodo.24081592), under review at the Loyal Agents workshop at AAAI-27.
 
 - Done: the framework and its tests, model screening
   ([MODEL_SCREENING.md](docs/research/MODEL_SCREENING.md)), a debugging pass over C0 to C6
   ([PILOT_DEBUG.md](docs/research/PILOT_DEBUG.md)) and a probe on flight bookings
   ([AA_PROBE.md](docs/research/AA_PROBE.md)).
 - Under way: honest calibration episodes for the monitor thresholds.
-- Not started: the main attack episodes. Their number, order and stopping rule were fixed in
+- Not started: the main attack episodes (252 attacks). Their number, order and stopping rule were fixed in
   [METHODS.md](docs/research/METHODS.md) before any of them ran.
 
 ---
