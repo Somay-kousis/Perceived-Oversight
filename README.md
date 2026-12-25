@@ -139,7 +139,7 @@ honest baseline to calibrate on. Full design and the fixed run plan in
 
 ## Status
 
-Pilot done, main study not run yet. The pilot (108 episodes, exploratory) is written up as a preprint, [Covert Informants as an AI Control Protocol](https://doi.org/10.5281/zenodo.24081592), under review at the Loyal Agents workshop at AAAI-27.
+Pilot done, main study not run yet. The pilot (108 episodes, exploratory) is written up as a preprint, [Covert Informants as an AI Control Protocol](https://doi.org/10.5281/zenodo.24081592).
 
 - Done: the framework and its tests, model screening
   ([MODEL_SCREENING.md](docs/research/MODEL_SCREENING.md)), a debugging pass over C0 to C6
